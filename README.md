@@ -88,5 +88,5 @@ Yeh tool sirf jaankari aur jaanch ke liye hai. Report ke results ek andaza dete 
 ## Contact
 
 **Sagar Computers**
-Indore, Madhya Pradesh
+Mandsaur, Madhya Pradesh
 Phone: _apna number yahan likhein_
